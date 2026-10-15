@@ -462,7 +462,6 @@ export const en: Translations = {
       },
     ],
     wechatLabel: 'WeChat',
-    website: 'www.learnscape.world',
     copy: 'Copy WeChat ID',
     copied: 'Copied',
     note: 'Request a demo, AI readiness diagnosis, or pilot plan',

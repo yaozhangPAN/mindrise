@@ -428,7 +428,6 @@ export const zh: Translations = {
       },
     ],
     wechatLabel: '联系微信',
-    website: 'www.learnscape.world',
     copy: '复制微信号',
     copied: '已复制',
     note: '获取公司与产品演示、学校 AI 需求诊断与试点方案',

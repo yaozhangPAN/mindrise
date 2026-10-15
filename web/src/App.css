@@ -540,16 +540,6 @@
   margin: 0 0 18px;
 }
 
-.contact-website {
-  color: var(--brand-sprout);
-  display: inline-block;
-  font-size: 14px;
-  font-weight: 600;
-  margin-top: 12px;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .hero {
   align-items: start;
   background: var(--background);

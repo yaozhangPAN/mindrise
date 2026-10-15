@@ -251,7 +251,6 @@ export type Translations = {
     deliverables: string
     steps: { index: string; title: string; text: string }[]
     wechatLabel: string
-    website: string
     copy: string
     copied: string
     note: string

@@ -47,9 +47,6 @@ export default function ContactPage() {
           {copied ? t.contact.copied : t.contact.copy}
         </button>
         <small>{t.contact.note}</small>
-        <a className="contact-website" href="https://www.learnscape.world" rel="noreferrer" target="_blank">
-          {t.contact.website}
-        </a>
       </div>
     </section>
   )
