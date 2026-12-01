@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext'
 
+const classroomUrl = 'https://family-learning-coach-azure.vercel.app'
+
 export default function AboutPage() {
   const { t } = useLanguage()
 
@@ -26,6 +28,7 @@ export default function AboutPage() {
             <Link className="button button-secondary" to="/products">
               {t.hero.ctaSecondary}
             </Link>
+            <a className="classroom-link" href="#ai-classroom">{t.classroom.title}</a>
           </div>
           <div className="hero-promise">{t.hero.promise}</div>
         </div>
@@ -50,6 +53,45 @@ export default function AboutPage() {
         </div>
       </section>
       <p className="identity-policy">{t.identity.policy}</p>
+
+      <section className="section classroom-section" id="ai-classroom" aria-labelledby="classroom-title">
+        <div className="section-heading">
+          <h2 id="classroom-title">{t.classroom.title}</h2>
+        </div>
+        <div className="classroom-grid">
+          <article className="classroom-card">
+            <img className="classroom-cover cuboid-cover" src="/media/classroom/cuboid.webp"
+              alt={t.classroom.geometry.alt} width="1200" height="600" loading="lazy" />
+            <div className="classroom-copy">
+              <p className="classroom-subject">{t.classroom.geometry.subject}</p>
+              <h3>{t.classroom.geometry.title}</h3>
+              <p>{t.classroom.geometry.description}</p>
+              <div className="classroom-actions">
+                <a className="button classroom-button" href={classroomUrl + '/geometry.html'}>
+                  {t.classroom.geometry.action}
+                </a>
+              </div>
+            </div>
+          </article>
+          <article className="classroom-card">
+            <img className="classroom-cover lunch-cover" src="/media/classroom/lunch-rush.webp"
+              alt={t.classroom.english.alt} width="621" height="621" loading="lazy" />
+            <div className="classroom-copy">
+              <p className="classroom-subject">{t.classroom.english.subject}</p>
+              <h3>{t.classroom.english.title}</h3>
+              <p>{t.classroom.english.description}</p>
+              <div className="classroom-actions">
+                <a className="button classroom-button" lang="en" href={classroomUrl + '/english/lunch/index.html'}>
+                  Lunch Rush
+                </a>
+                <a className="classroom-link" lang="en" href={classroomUrl + '/english/clubs/index.html'}>
+                  Find Your Club
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
       <section className="section about-section" id="about">
         <div className="section-heading split-heading">

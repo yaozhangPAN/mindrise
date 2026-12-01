@@ -64,6 +64,22 @@ export const zh: Translations = {
     policy:
       'AI 转型的第一性问题，不是「买什么工具」，而是「沉淀什么资产」——工具会过时，沉淀在学校手里的资产随时间增值。',
   },
+  classroom: {
+    title: '体验 AI 课堂',
+    geometry: {
+      subject: '数学 AI 微课 · 立体几何',
+      title: '学生卡在这一步时，AI 怎么教？',
+      description: '旋转长方体，找出体对角线 AG。先跟 AI 导师用勾股定理解一道例题，再换一个长方体，自己算一遍。',
+      alt: '长方体课堂板书，连接相对顶点 A 和 G 的体对角线已高亮。',
+      action: '进入立体几何课堂',
+    },
+    english: {
+      subject: '英语 AI 微课 · 情境口语',
+      title: '想点的三明治卖完了，你会怎么说？',
+      description: '在 Lunch Rush 里用英语换一份午餐，或在 Find Your Club 的校园社团招新现场介绍自己的兴趣。选个场景，开口试试。',
+      alt: '日漫风格的校园食堂里，一名学生背着书包走向点餐窗口。',
+    },
+  },
   about: {
     kicker: '我们是谁',
     title: '连接四个角色，让成长持续发生',

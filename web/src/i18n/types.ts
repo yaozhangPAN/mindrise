@@ -138,6 +138,11 @@ export type Translations = {
     audience: { label: string; value: string }
     policy: string
   }
+  classroom: {
+    title: string
+    geometry: { subject: string; title: string; description: string; alt: string; action: string }
+    english: { subject: string; title: string; description: string; alt: string }
+  }
   about: {
     kicker: string
     title: string

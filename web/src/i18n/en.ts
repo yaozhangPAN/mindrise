@@ -76,6 +76,22 @@ export const en: Translations = {
     policy:
       'The first question of AI transformation is not which tool to buy, but which assets to build — tools age; school-owned assets appreciate over time.',
   },
+  classroom: {
+    title: 'Try an AI class',
+    geometry: {
+      subject: 'Maths · Solid geometry',
+      title: 'How does the tutor help when a student gets stuck?',
+      description: 'Rotate the cuboid to find its space diagonal, AG. Work through one example with the AI tutor using Pythagoras’ theorem, then solve a new one on your own.',
+      alt: 'A cuboid on the lesson board with its space diagonal from A to G highlighted.',
+      action: 'Try the geometry lesson',
+    },
+    english: {
+      subject: 'English · Speaking practice',
+      title: 'Your sandwich is sold out. What do you say next?',
+      description: 'Ask for something else at the canteen in Lunch Rush, or talk about your interests at a school club fair in Find Your Club. Pick a scene and try it aloud.',
+      alt: 'An anime-style school canteen with a student approaching the lunch counter.',
+    },
+  },
   about: {
     kicker: 'Who we are',
     title: 'Connect four roles so growth keeps happening',
