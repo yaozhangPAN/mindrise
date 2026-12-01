@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext'
 
@@ -5,6 +6,12 @@ const classroomUrl = 'https://family-learning-coach-azure.vercel.app'
 
 export default function AboutPage() {
   const { t } = useLanguage()
+
+  useEffect(() => {
+    if (window.location.hash === '#ai-classroom') {
+      document.getElementById('ai-classroom')?.scrollIntoView({ behavior: 'instant' })
+    }
+  }, [])
 
   return (
     <>
