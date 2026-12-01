@@ -94,6 +94,9 @@ export default function AboutPage() {
                 <a className="classroom-link" lang="en" href={classroomUrl + '/english/clubs/index.html'}>
                   Find Your Club
                 </a>
+                <a className="classroom-link" href={classroomUrl + '/english/styles.html'}>
+                  {t.classroom.english.styleSurvey}
+                </a>
               </div>
             </div>
           </article>

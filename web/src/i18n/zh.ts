@@ -78,6 +78,7 @@ export const zh: Translations = {
       title: '想点的三明治卖完了，你会怎么说？',
       description: '在 Lunch Rush 里用英语换一份午餐，或在 Find Your Club 的校园社团招新现场介绍自己的兴趣。选个场景，开口试试。',
       alt: '日漫风格的校园食堂里，一名学生背着书包走向点餐窗口。',
+      styleSurvey: '互动英语风格测试',
     },
   },
   about: {

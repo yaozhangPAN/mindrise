@@ -90,6 +90,7 @@ export const en: Translations = {
       title: 'Your sandwich is sold out. What do you say next?',
       description: 'Ask for something else at the canteen in Lunch Rush, or talk about your interests at a school club fair in Find Your Club. Pick a scene and try it aloud.',
       alt: 'An anime-style school canteen with a student approaching the lunch counter.',
+      styleSurvey: 'English Lesson Style Survey',
     },
   },
   about: {
