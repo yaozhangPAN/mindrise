@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext'
 
-const classroomUrl = 'https://family-learning-coach-azure.vercel.app'
+const classroomUrl = 'https://app.learnscape.world'
 
 export default function AboutPage() {
   const { t } = useLanguage()
