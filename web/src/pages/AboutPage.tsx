@@ -66,6 +66,22 @@ export default function AboutPage() {
           <h2 id="classroom-title">{t.classroom.title}</h2>
         </div>
         <div className="classroom-grid">
+          <a className="classroom-card classroom-featured"
+            href={classroomUrl + '/api/course-studio/classroom/H0sfRfZJHZCSHHMFknOAf2wy1nSfw-uu'}
+            aria-labelledby="volume-title volume-subject volume-action">
+            <img className="classroom-cover" src="/volume-blocks.svg"
+              alt={t.classroom.volume.alt} width="800" height="600" loading="lazy" />
+            <div className="classroom-copy">
+              <p className="classroom-subject" id="volume-subject">{t.classroom.volume.subject}</p>
+              <h3 id="volume-title">{t.classroom.volume.title}</h3>
+              <p>{t.classroom.volume.description}</p>
+              <div className="classroom-actions">
+                <span className="button button-accent" id="volume-action">
+                  {t.classroom.volume.action} <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </div>
+          </a>
           <article className="classroom-card">
             <img className="classroom-cover cuboid-cover" src="/media/classroom/cuboid.webp"
               alt={t.classroom.geometry.alt} width="1200" height="600" loading="lazy" />

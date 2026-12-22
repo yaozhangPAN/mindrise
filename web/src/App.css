@@ -949,8 +949,28 @@
   text-decoration: underline;
   text-underline-offset: .25em;
 }
+.classroom-featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+}
+.classroom-featured .classroom-cover {
+  width: 40%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #084c50;
+}
+.classroom-featured .classroom-copy {
+  justify-content: center;
+  padding: clamp(20px, 4vw, 64px);
+}
+.classroom-featured h3 { font-size: clamp(1.65rem, 2.6vw, 2.5rem); }
+.classroom-featured .classroom-actions { margin-top: 0; }
+.classroom-featured:hover .button-accent { background: var(--sprout-hover); }
+.classroom-featured:focus-visible { outline: 3px solid var(--brand-ink); outline-offset: 3px; }
 @media (max-width: 720px) {
   .classroom-grid { grid-template-columns: 1fr; }
+  .classroom-featured { flex-direction: column; }
+  .classroom-featured .classroom-cover { width: 100%; }
 }
 
 .role-network {
