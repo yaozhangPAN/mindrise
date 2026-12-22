@@ -66,6 +66,13 @@ export const zh: Translations = {
   },
   classroom: {
     title: '体验 AI 课堂',
+    volume: {
+      subject: '小学数学 · 中文授课',
+      title: '长方体的体积',
+      description: '用小正方体铺满一层。再铺上同样的一层，体积会变成原来的几倍？',
+      alt: '彩色小正方体铺满了底层，第二层还没搭完。',
+      action: '动手搭一搭',
+    },
     geometry: {
       subject: '数学 AI 微课 · 立体几何',
       title: '学生卡在这一步时，AI 怎么教？',

@@ -78,6 +78,13 @@ export const en: Translations = {
   },
   classroom: {
     title: 'Try an AI class',
+    volume: {
+      subject: 'Primary maths · Taught in Chinese',
+      title: 'Volume of a cuboid',
+      description: 'Build one layer of unit cubes. What happens to the volume when you add a second layer just like it?',
+      alt: 'Colourful unit cubes form a complete first layer and a partially built second layer.',
+      action: 'Start building',
+    },
     geometry: {
       subject: 'Maths · Solid geometry',
       title: 'How does the tutor help when a student gets stuck?',
