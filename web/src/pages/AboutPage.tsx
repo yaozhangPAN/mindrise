@@ -67,6 +67,22 @@ export default function AboutPage() {
         </div>
         <div className="classroom-grid">
           <a className="classroom-card classroom-featured"
+            href={classroomUrl + '/explore/lab.html'}
+            aria-labelledby="explore-title explore-subject explore-action">
+            <img className="classroom-cover" src="/explore-lab.svg"
+              alt={t.classroom.explore.alt} width="800" height="600" loading="lazy" />
+            <div className="classroom-copy">
+              <p className="classroom-subject" id="explore-subject">{t.classroom.explore.subject}</p>
+              <h3 id="explore-title">{t.classroom.explore.title}</h3>
+              <p>{t.classroom.explore.description}</p>
+              <div className="classroom-actions">
+                <span className="button button-accent" id="explore-action">
+                  {t.classroom.explore.action} <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </div>
+          </a>
+          <a className="classroom-card classroom-featured"
             href={classroomUrl + '/api/course-studio/classroom/H0sfRfZJHZCSHHMFknOAf2wy1nSfw-uu'}
             aria-labelledby="volume-title volume-subject volume-action">
             <img className="classroom-cover" src="/volume-blocks.svg"

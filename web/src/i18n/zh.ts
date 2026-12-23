@@ -66,6 +66,13 @@ export const zh: Translations = {
   },
   classroom: {
     title: '体验 AI 课堂',
+    explore: {
+      subject: '高中物理 3 课 · 小学数学 1 课 · 中文授课',
+      title: '互动探究微课',
+      description: '两人保持拉力大小不变，只改变夹角，合力会怎样变？先预测，再调角度验证。你还可以操作磁铁小车、搭积木。',
+      alt: '两支力的箭头组成平行四边形，橙色对角线表示合力。旁边是逐层搭起的积木。',
+      action: '选择一堂课',
+    },
     volume: {
       subject: '小学数学 · 中文授课',
       title: '长方体的体积',
