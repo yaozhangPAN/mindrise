@@ -81,9 +81,15 @@ export const en: Translations = {
     explore: {
       subject: '3 high school physics lessons · 1 primary maths lesson · Taught in Chinese',
       title: 'Interactive Inquiry Lessons',
-      description: 'What happens when two people change the angle between their ropes but pull just as hard? Predict, then adjust the angle to check. You can also try magnetic carts or build with cubes.',
+      description: 'No sign-in needed. Make a prediction, adjust the forces or stack the blocks, then check your results.',
       alt: 'An orange diagonal shows the resultant of two forces in a parallelogram. Unit cubes are stacked in layers beside it.',
-      action: 'Choose a lesson',
+      action: 'View all four lessons',
+      lessons: {
+        1560: 'Reading force arrows',
+        1561: 'Can forces cancel?',
+        1562: 'Adding and resolving forces',
+        1563: 'Height and volume',
+      },
     },
     volume: {
       subject: 'Primary maths · Taught in Chinese',
