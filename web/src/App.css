@@ -965,6 +965,38 @@
 }
 .classroom-featured h3 { font-size: clamp(1.65rem, 2.6vw, 2.5rem); }
 .classroom-featured .classroom-actions { margin-top: 0; }
+.inquiry-feature { position: relative; }
+.inquiry-feature .classroom-actions { padding-top: 2px; }
+.inquiry-feature .button-accent:hover { transform: none; }
+.inquiry-feature .button-accent::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.inquiry-lessons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.inquiry-lessons .classroom-link {
+  position: relative;
+  z-index: 1;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid var(--ink-200);
+  border-radius: 10px;
+  color: var(--brand-ink);
+  line-height: 1.35;
+  text-decoration: none;
+}
+.inquiry-lessons .classroom-link:is(:hover, :focus-visible) {
+  background: var(--brand-ink);
+  color: white;
+}
+@media (max-width: 500px) {
+  .inquiry-lessons { grid-template-columns: 1fr; }
+}
 .classroom-featured:hover .button-accent { background: var(--sprout-hover); }
 .classroom-featured:focus-visible { outline: 3px solid var(--brand-ink); outline-offset: 3px; }
 @media (max-width: 720px) {

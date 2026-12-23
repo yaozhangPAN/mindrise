@@ -66,22 +66,27 @@ export default function AboutPage() {
           <h2 id="classroom-title">{t.classroom.title}</h2>
         </div>
         <div className="classroom-grid">
-          <a className="classroom-card classroom-featured"
-            href={classroomUrl + '/explore/lab.html'}
-            aria-labelledby="explore-title explore-subject explore-action">
+          <article className="classroom-card classroom-featured inquiry-feature" aria-labelledby="explore-title">
             <img className="classroom-cover" src="/explore-lab.svg"
               alt={t.classroom.explore.alt} width="800" height="600" loading="lazy" />
             <div className="classroom-copy">
-              <p className="classroom-subject" id="explore-subject">{t.classroom.explore.subject}</p>
+              <p className="classroom-subject">{t.classroom.explore.subject}</p>
               <h3 id="explore-title">{t.classroom.explore.title}</h3>
               <p>{t.classroom.explore.description}</p>
+              <div className="inquiry-lessons">
+                {([1560, 1561, 1562, 1563] as const).map(id => (
+                  <a className="classroom-link" key={id} href={classroomUrl + '/explore/lab.html?lesson=' + id}>
+                    {t.classroom.explore.lessons[id]} <span aria-hidden="true">→</span>
+                  </a>
+                ))}
+              </div>
               <div className="classroom-actions">
-                <span className="button button-accent" id="explore-action">
+                <a className="button button-accent" href={classroomUrl + '/explore/lab.html'}>
                   {t.classroom.explore.action} <span aria-hidden="true">→</span>
-                </span>
+                </a>
               </div>
             </div>
-          </a>
+          </article>
           <a className="classroom-card classroom-featured"
             href={classroomUrl + '/api/course-studio/classroom/H0sfRfZJHZCSHHMFknOAf2wy1nSfw-uu'}
             aria-labelledby="volume-title volume-subject volume-action">
