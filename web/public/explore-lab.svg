@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#126970"/>
+      <stop offset="1" stop-color="#063443"/>
+    </linearGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="40" height="40">
+      <path d="M0 40V0H40" stroke="#86d9c9" stroke-opacity=".18" stroke-width="2" fill="none"/>
+      <circle cx="1" cy="1" r="1.5" fill="#cdfbe0" opacity=".4"/>
+    </pattern>
+    <g id="cube" stroke="#123c4c" stroke-width="3" stroke-linejoin="round">
+      <path d="M0 0 60 30 0 60-60 30Z" fill="#b5fbe0"/>
+      <path d="M-60 30 0 60V127L-60 97Z" fill="#67dbbb"/>
+      <path d="M0 60 60 30V97L0 127Z" fill="#2db4a2"/>
+    </g>
+    <g id="cap" stroke="#123c4c" stroke-width="3" stroke-linejoin="round">
+      <path d="M0 0 60 30 0 60-60 30Z" fill="#fff2af"/>
+      <path d="M-60 30 0 60V127L-60 97Z" fill="#ffc563"/>
+      <path d="M0 60 60 30V97L0 127Z" fill="#ee8746"/>
+    </g>
+  </defs>
+  <rect width="800" height="600" fill="url(#board)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <g transform="translate(118 332)">
+    <path d="M0 0H270L438-224H168Z" fill="#8ff9dc" opacity=".07"/>
+    <path d="M270 0 438-224H168" fill="none" stroke="#bceadb" stroke-width="5" stroke-dasharray="11 11"/>
+    <path d="M60-80A100 100 0 0 1 100 0" stroke="#bceadb" stroke-width="5" fill="none"/>
+    <g fill="#f1fbd7">
+      <path d="M0-5H230V-18L270 0 230 18V5H0Z"/>
+      <path d="M0-5H240V-18L280 0 240 18V5H0Z" transform="rotate(-53.130102)"/>
+    </g>
+    <path d="M0-6H447V-20L492 0 447 20V6H0Z" transform="rotate(-27.086)" fill="#ffb860"/>
+    <circle r="16" fill="#093d47" stroke="#f1fbd7" stroke-width="7"/>
+  </g>
+  <g transform="translate(541 322)">
+    <path d="M-160 146 10 58 215 160 43 248Z" fill="#002932" opacity=".56"/>
+    <use xlink:href="#cube"/>
+    <use xlink:href="#cube" x="-60" y="30"/>
+    <use xlink:href="#cube" x="60" y="30"/>
+    <use xlink:href="#cube" x="0" y="60"/>
+    <use xlink:href="#cube" x="120" y="60"/>
+    <use xlink:href="#cube" x="60" y="90"/>
+    <use xlink:href="#cap" y="-67"/>
+    <use xlink:href="#cap" x="-60" y="-37"/>
+    <path d="M60 96 108 120 60 144 12 120Z" stroke="#237a68" fill="none" stroke-width="4" stroke-dasharray="8 7"/>
+  </g>
+</svg>

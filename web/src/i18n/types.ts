@@ -140,6 +140,7 @@ export type Translations = {
   }
   classroom: {
     title: string
+    explore: { subject: string; title: string; description: string; alt: string; action: string }
     volume: { subject: string; title: string; description: string; alt: string; action: string }
     geometry: { subject: string; title: string; description: string; alt: string; action: string }
     english: { subject: string; title: string; description: string; alt: string; styleSurvey: string }

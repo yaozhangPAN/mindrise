@@ -78,6 +78,13 @@ export const en: Translations = {
   },
   classroom: {
     title: 'Try an AI class',
+    explore: {
+      subject: '3 high school physics lessons · 1 primary maths lesson · Taught in Chinese',
+      title: 'Interactive Inquiry Lessons',
+      description: 'What happens when two people change the angle between their ropes but pull just as hard? Predict, then adjust the angle to check. You can also try magnetic carts or build with cubes.',
+      alt: 'An orange diagonal shows the resultant of two forces in a parallelogram. Unit cubes are stacked in layers beside it.',
+      action: 'Choose a lesson',
+    },
     volume: {
       subject: 'Primary maths · Taught in Chinese',
       title: 'Volume of a cuboid',
